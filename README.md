@@ -99,6 +99,24 @@ Figures are from my résumé. Public sources for the NPCI work are linked on the
 <img src="docs/readme/sections/case-study.webp" alt="Back of the CBDC × Tokenized Assets note: problem, process, key decisions and the UX law behind each" width="100%">
 </details>
 
+## Full case studies
+
+Each note also has its own page, and there is an eleventh on voucher balances, at [shyamkandu.github.io/case-studies](https://shyamkandu.github.io/case-studies/): the problem, who it served, constraints, process, decisions with what each one replaced, annotated screens, results, and what I would change. Two figures are interactive: the minimum top-up in Add Money, and the button pair checker in Tuxedo.
+
+| Case study | Where and when | Result |
+|---|---|---|
+| [CBDC × Tokenized Assets](https://shyamkandu.github.io/case-studies/cbdc-tokenized-assets/) | NPCI, 2026 | Days to real time |
+| [CBDC and UMI Sandbox](https://shyamkandu.github.io/case-studies/cbdc-umi-sandbox/) | NPCI, 2025 | 150+ fintechs |
+| [Programmable CBDC and e₹ Wallet](https://shyamkandu.github.io/case-studies/programmable-cbdc-wallet/) | NPCI, 2023 to now | 35% faster |
+| [iUPI Certification Portal](https://shyamkandu.github.io/case-studies/iupi-certification-portal/) | NPCI, 2023 to now | 6 weeks to 10 days |
+| [Nfinite Certification and API Accelerator](https://shyamkandu.github.io/case-studies/nfinite-certification/) | NPCI, 2023 to now | 3 months to 21 days |
+| [NPCI Onboard](https://shyamkandu.github.io/case-studies/npci-onboard/) | NPCI, 2026 | In progress |
+| [Add Money and Turbo Checkout](https://shyamkandu.github.io/case-studies/add-money-turbo-checkout/) | Amazon Pay, 2022 to 2023 | Drop-offs, 40% fewer |
+| [Tuxedo Design System](https://shyamkandu.github.io/case-studies/tuxedo-design-system/) | Amazon Pay, 2022 to 2023 | 1 system |
+| [Gift Card Suite](https://shyamkandu.github.io/case-studies/gift-card-suite/) | Amazon Pay, 2022 to 2023 | 3× sales |
+| [Seller University Redesign](https://shyamkandu.github.io/case-studies/seller-university/) | Amazon Seller (US), 2022 to 2023 | +52% engagement |
+| [Voucher Balance Visibility](https://shyamkandu.github.io/case-studies/voucher-balance/) | Amazon Pay, 2023 | Proposal |
+
 ## The other sections
 
 ### Worked at, and daily tools
@@ -270,13 +288,20 @@ One `index.html` with its own CSS and JavaScript. No framework, no build step, n
 
 ```text
 .
-├── index.html                 the whole site
+├── index.html                 the portfolio
+├── case-studies/              an index and eleven case studies
 ├── README.md
 ├── Shyam_Kandu_Resume.pdf
+├── assets/css/                styles for the case studies
+├── assets/js/                 behaviour for the case studies
 ├── assets/img/
 │   ├── brand/                 favicon, touch icon, share image
 │   ├── profile/               portrait, watermark, hills
 │   ├── products/              screens for the ten products
+│   ├── case-studies/
+│   │   ├── screens/           product screens used in the case studies
+│   │   ├── patterns/          banknote line patterns
+│   │   └── share/             link preview images
 │   ├── minimal-art/           16 artworks
 │   ├── photography/           16 photographs
 │   ├── braj-holi/             8 photographs
