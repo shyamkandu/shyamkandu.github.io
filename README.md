@@ -101,7 +101,7 @@ Figures are from my résumé. Public sources for the NPCI work are linked on the
 
 ## Full case studies
 
-Each note also has its own page at [shyamkandu.github.io/case-studies](https://shyamkandu.github.io/case-studies/): the problem, who it served, constraints, process, decisions with what each one replaced, annotated screens, results, and what I would change. Two figures are interactive: the minimum top-up in Add Money, and the button pair checker in Tuxedo.
+Each note also has its own page, and there is an eleventh on voucher balances, at [shyamkandu.github.io/case-studies](https://shyamkandu.github.io/case-studies/): the problem, who it served, constraints, process, decisions with what each one replaced, annotated screens, results, and what I would change. Two figures are interactive: the minimum top-up in Add Money, and the button pair checker in Tuxedo.
 
 | Case study | Where and when | Result |
 |---|---|---|
@@ -115,6 +115,7 @@ Each note also has its own page at [shyamkandu.github.io/case-studies](https://s
 | [Tuxedo Design System](https://shyamkandu.github.io/case-studies/tuxedo-design-system/) | Amazon Pay, 2022 to 2023 | 1 system |
 | [Gift Card Suite](https://shyamkandu.github.io/case-studies/gift-card-suite/) | Amazon Pay, 2022 to 2023 | 3× sales |
 | [Seller University Redesign](https://shyamkandu.github.io/case-studies/seller-university/) | Amazon Seller (US), 2022 to 2023 | +52% engagement |
+| [Voucher Balance Visibility](https://shyamkandu.github.io/case-studies/voucher-balance/) | Amazon Pay, 2023 | Proposal |
 
 ## The other sections
 
@@ -288,7 +289,7 @@ One `index.html` with its own CSS and JavaScript. No framework, no build step, n
 ```text
 .
 ├── index.html                 the portfolio
-├── case-studies/              an index and one page for each of the ten products
+├── case-studies/              an index and eleven case studies
 ├── README.md
 ├── Shyam_Kandu_Resume.pdf
 ├── assets/css/                styles for the case studies
@@ -297,7 +298,10 @@ One `index.html` with its own CSS and JavaScript. No framework, no build step, n
 │   ├── brand/                 favicon, touch icon, share image
 │   ├── profile/               portrait, watermark, hills
 │   ├── products/              screens for the ten products
-│   ├── case-studies/          line patterns and share images
+│   ├── case-studies/
+│   │   ├── screens/           product screens used in the case studies
+│   │   ├── patterns/          banknote line patterns
+│   │   └── share/             link preview images
 │   ├── minimal-art/           16 artworks
 │   ├── photography/           16 photographs
 │   ├── braj-holi/             8 photographs
