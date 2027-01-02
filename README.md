@@ -101,21 +101,20 @@ Figures are from my résumé. Public sources for the NPCI work are linked on the
 
 ## Full case studies
 
-Each note also has its own page, and there is an eleventh on voucher balances, at [shyamkandu.github.io/case-studies](https://shyamkandu.github.io/case-studies/): the problem, who it served, constraints, process, decisions with what each one replaced, annotated screens, results, and what I would change. Two figures are interactive: the minimum top-up in Add Money, and the button pair checker in Tuxedo.
+Every note opens its full case study on the same page, from the button on its back: the problem, who it served, constraints, process, decisions with what each one replaced, annotated screens, results, and what I would change. The voucher balance proposal is part of the Gift Card Suite. Two figures are interactive: the minimum top-up in Add Money, and the button pair checker in Tuxedo.
 
 | Case study | Where and when | Result |
 |---|---|---|
-| [CBDC × Tokenized Assets](https://shyamkandu.github.io/case-studies/cbdc-tokenized-assets/) | NPCI, 2026 | Days to real time |
-| [CBDC and UMI Sandbox](https://shyamkandu.github.io/case-studies/cbdc-umi-sandbox/) | NPCI, 2025 | 150+ fintechs |
-| [Programmable CBDC and e₹ Wallet](https://shyamkandu.github.io/case-studies/programmable-cbdc-wallet/) | NPCI, 2023 to now | 35% faster |
-| [iUPI Certification Portal](https://shyamkandu.github.io/case-studies/iupi-certification-portal/) | NPCI, 2023 to now | 6 weeks to 10 days |
-| [Nfinite Certification and API Accelerator](https://shyamkandu.github.io/case-studies/nfinite-certification/) | NPCI, 2023 to now | 3 months to 21 days |
-| [NPCI Onboard](https://shyamkandu.github.io/case-studies/npci-onboard/) | NPCI, 2026 | In progress |
-| [Add Money and Turbo Checkout](https://shyamkandu.github.io/case-studies/add-money-turbo-checkout/) | Amazon Pay, 2022 to 2023 | Drop-offs, 40% fewer |
-| [Tuxedo Design System](https://shyamkandu.github.io/case-studies/tuxedo-design-system/) | Amazon Pay, 2022 to 2023 | 1 system |
-| [Gift Card Suite](https://shyamkandu.github.io/case-studies/gift-card-suite/) | Amazon Pay, 2022 to 2023 | 3× sales |
-| [Seller University Redesign](https://shyamkandu.github.io/case-studies/seller-university/) | Amazon Seller (US), 2022 to 2023 | +52% engagement |
-| [Voucher Balance Visibility](https://shyamkandu.github.io/case-studies/voucher-balance/) | Amazon Pay, 2023 | Proposal |
+| [CBDC × Tokenized Assets](https://shyamkandu.github.io/#case/cbdc-tokenized-assets) | NPCI, 2026 | Days to real time |
+| [CBDC and UMI Sandbox](https://shyamkandu.github.io/#case/cbdc-umi-sandbox) | NPCI, 2025 | 150+ fintechs |
+| [Programmable CBDC and e₹ Wallet](https://shyamkandu.github.io/#case/programmable-cbdc-wallet) | NPCI, 2023 to now | 35% faster |
+| [iUPI Certification Portal](https://shyamkandu.github.io/#case/iupi-certification-portal) | NPCI, 2023 to now | 6 weeks to 10 days |
+| [Nfinite Certification and API Accelerator](https://shyamkandu.github.io/#case/nfinite-certification) | NPCI, 2023 to now | 3 months to 21 days |
+| [NPCI Onboard](https://shyamkandu.github.io/#case/npci-onboard) | NPCI, 2026 | In progress |
+| [Add Money and Turbo Checkout](https://shyamkandu.github.io/#case/add-money-turbo-checkout) | Amazon Pay, 2022 to 2023 | Drop-offs, 40% fewer |
+| [Tuxedo Design System](https://shyamkandu.github.io/#case/tuxedo-design-system) | Amazon Pay, 2022 to 2023 | 1 system |
+| [Gift Card Suite](https://shyamkandu.github.io/#case/gift-card-suite) | Amazon Pay, 2022 to 2023 | 3× sales |
+| [Seller University Redesign](https://shyamkandu.github.io/#case/seller-university) | Amazon Seller (US), 2022 to 2023 | +52% engagement |
 
 ## The other sections
 
@@ -257,7 +256,7 @@ There are no audio files. Every sound is synthesised in the browser with the Web
 | --- | --- |
 | `F` | Turn the current note over, while the notes are on screen |
 | Hold `L` | Hold the current note to the light, while the notes are on screen |
-| `Esc` | Turn the note back, or close the menu or an open picture |
+| `Esc` | Turn the note back, or close the menu, an open picture or a case study |
 | `↑` `↓` | Move between UX laws |
 | `←` `→` | Move between gallery tabs, or between pictures in the viewer |
 | Hold `Space` or `Enter` | Light a note or pour the chai when its button is focused |
@@ -289,7 +288,7 @@ One `index.html` with its own CSS and JavaScript. No framework, no build step, n
 ```text
 .
 ├── index.html                 the portfolio
-├── case-studies/              an index and eleven case studies
+├── case-studies/              the full case study behind each note
 ├── README.md
 ├── Shyam_Kandu_Resume.pdf
 ├── assets/css/                styles for the case studies

@@ -40,4 +40,12 @@ if(pair){const up=()=>{const v=n=>+pair.elements[n].value,a=v('pa'),b=v('pb'),hi
   m.innerHTML=eq?'<b>Works.</b> Two low-emphasis buttons offer equal choices.':`<b>${ok?'Works.':'Does not work.'}</b> ${hi} minus ${lo} is ${d}. ${ok?'One action leads.':d?'The two are too close to tell apart.':'Both ask for the same attention.'}`};
  pair.addEventListener('change',up);up()}
 const yr=$('#yr');if(yr)yr.textContent=new Date().getFullYear();
+
+/* opened over its note on the home page: links and Escape are handed to that page, and nothing is added to the browser history */
+if(root.classList.contains('in')){const say=m=>parent.postMessage({sk:m},location.origin==='null'?'*':location.origin);
+ document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey||a.target==='_blank'||!/^(https?|file):/.test(a.protocol))return;
+  if(a.pathname===location.pathname){const s=document.getElementById(a.hash.slice(1));if(!s)return;e.preventDefault();s.scrollIntoView();s.tabIndex=-1;s.focus({preventScroll:true});return}
+  const c=a.pathname.match(/\/case-studies\/([\w-]+)\/$/);e.preventDefault();say(c?{open:c[1]}:{home:a.hash.slice(1),law:a.classList.contains('law')?a.textContent:''})});
+ addEventListener('keydown',e=>{if(e.key==='Escape'&&!(dlg&&dlg.open)){e.preventDefault();say({close:1})}});
+ say({ready:1})}
 })();
