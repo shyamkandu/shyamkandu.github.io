@@ -79,7 +79,7 @@ Scrolling deals the notes into a stack. The front carries the result, the back c
 | No. | Product | Status | Key decision | Outcomes |
 | --- | --- | --- | --- | --- |
 | 1 | [CBDC × Tokenized Assets](https://shyamkandu.github.io/#cd)<br>NPCI, 2026 | Live at GFF 2026 | Join the securities and funds legs into one atomic transaction | Bond settlement from days to real time, no counterparty risk window |
-| 2 | [CBDC and UMI Sandbox](https://shyamkandu.github.io/#sb)<br>NPCI, 2025 | Inaugurated by the RBI Governor at GFF 2025 | Four guided stages instead of an open console | 150+ fintechs testing live |
+| 2 | [CBDC and UMI Sandbox](https://shyamkandu.github.io/#sb)<br>NPCI, 2025 | Inaugurated by the RBI Governor at GFF 2025 | Four guided stages instead of an open console | 150+ fintechs testing |
 | 3 | [Programmable CBDC and e₹ Wallet](https://shyamkandu.github.io/#pcbdc)<br>NPCI, 2023 to now | Live in Gujarat and Odisha | Familiar denominations; each token carries its own rules | 35% less settlement time, 10+ banks on the wallet |
 | 4 | [iUPI Certification Portal](https://shyamkandu.github.io/#iupi)<br>NPCI, 2023 to now | Live | Automate testing that had been manual | 6 weeks to 10 days, 15+ international launches |
 | 5 | [Nfinite Certification and API Accelerator](https://shyamkandu.github.io/#nf)<br>NPCI, 2023 to now | Live | Validate the redesign with usability testing before launch | 3 months to 21 days, +40% satisfaction, 100+ new partners |
