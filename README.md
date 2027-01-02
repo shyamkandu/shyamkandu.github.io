@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://shyamkandu.github.io"><img src="docs/readme/hero.webp" alt="Portfolio hero in dark mode: a green e₹ banknote with a portrait of Shyam Kandu, his signature and a holographic seal" width="100%"></a>
+  <a href="https://shyamkandu.github.io"><img src="docs/readme/sections/hero.webp" alt="Portfolio hero in dark mode: a green e₹ banknote with a portrait of Shyam Kandu, his signature and a holographic seal" width="100%"></a>
 </p>
 
 <h1 align="center">Shyam Kandu, Senior UI/UX Designer</h1>
@@ -23,7 +23,7 @@ I design products for India's payment rails. At the National Payments Corporatio
 
 I studied commerce, started in HR and operations, and taught myself design after hours. I prototype in code, so stakeholders review working software instead of static decks.
 
-<img src="docs/readme/about.webp" alt="Reverse of the hero note: summary, career numbers, how I work and contact links" width="100%">
+<img src="docs/readme/sections/about.webp" alt="Reverse of the hero note: summary, career numbers, how I work and contact links" width="100%">
 
 | 2 | 150+ | 10+ | 10 days |
 | --- | --- | --- | --- |
@@ -51,28 +51,28 @@ I studied commerce, started in HR and operations, and taught myself design after
 
 Scrolling deals the notes into a stack. The front carries the result, the back carries the full case: problem, users, process, constraints, decisions and outcomes.
 
-<img src="docs/readme/motion-deck.webp" alt="Animation: notes stack over each other on scroll while their line patterns print" width="100%">
+<img src="docs/readme/motion/deck.webp" alt="Animation: notes stack over each other on scroll while their line patterns print" width="100%">
 
 <table>
   <tr>
-    <td width="50%"><a href="https://shyamkandu.github.io/#cd"><img src="docs/readme/note-01-cbdc-tokenized-assets.webp" alt="Note 1: CBDC × Tokenized Assets"></a></td>
-    <td width="50%"><a href="https://shyamkandu.github.io/#sb"><img src="docs/readme/note-02-cbdc-umi-sandbox.webp" alt="Note 2: CBDC and UMI Sandbox"></a></td>
+    <td width="50%"><a href="https://shyamkandu.github.io/#cd"><img src="docs/readme/products/01-cbdc-tokenized-assets.webp" alt="Note 1: CBDC × Tokenized Assets"></a></td>
+    <td width="50%"><a href="https://shyamkandu.github.io/#sb"><img src="docs/readme/products/02-cbdc-umi-sandbox.webp" alt="Note 2: CBDC and UMI Sandbox"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://shyamkandu.github.io/#pcbdc"><img src="docs/readme/note-03-programmable-cbdc-wallet.webp" alt="Note 3: Programmable CBDC and e₹ Wallet"></a></td>
-    <td width="50%"><a href="https://shyamkandu.github.io/#iupi"><img src="docs/readme/note-04-iupi-certification.webp" alt="Note 4: iUPI Certification Portal"></a></td>
+    <td width="50%"><a href="https://shyamkandu.github.io/#pcbdc"><img src="docs/readme/products/03-programmable-cbdc-wallet.webp" alt="Note 3: Programmable CBDC and e₹ Wallet"></a></td>
+    <td width="50%"><a href="https://shyamkandu.github.io/#iupi"><img src="docs/readme/products/04-iupi-certification.webp" alt="Note 4: iUPI Certification Portal"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://shyamkandu.github.io/#nf"><img src="docs/readme/note-05-nfinite-certification.webp" alt="Note 5: Nfinite Certification and API Accelerator"></a></td>
-    <td width="50%"><a href="https://shyamkandu.github.io/#onb"><img src="docs/readme/note-06-npci-onboard.webp" alt="Note 6: NPCI Onboard"></a></td>
+    <td width="50%"><a href="https://shyamkandu.github.io/#nf"><img src="docs/readme/products/05-nfinite-certification.webp" alt="Note 5: Nfinite Certification and API Accelerator"></a></td>
+    <td width="50%"><a href="https://shyamkandu.github.io/#onb"><img src="docs/readme/products/06-npci-onboard.webp" alt="Note 6: NPCI Onboard"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://shyamkandu.github.io/#add"><img src="docs/readme/note-07-add-money-turbo-checkout.webp" alt="Note 7: Add Money and Turbo Checkout"></a></td>
-    <td width="50%"><a href="https://shyamkandu.github.io/#tux"><img src="docs/readme/note-08-tuxedo-design-system.webp" alt="Note 8: Tuxedo Design System"></a></td>
+    <td width="50%"><a href="https://shyamkandu.github.io/#add"><img src="docs/readme/products/07-add-money-turbo-checkout.webp" alt="Note 7: Add Money and Turbo Checkout"></a></td>
+    <td width="50%"><a href="https://shyamkandu.github.io/#tux"><img src="docs/readme/products/08-tuxedo-design-system.webp" alt="Note 8: Tuxedo Design System"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://shyamkandu.github.io/#gift"><img src="docs/readme/note-09-gift-card-suite.webp" alt="Note 9: Gift Card Suite"></a></td>
-    <td width="50%"><a href="https://shyamkandu.github.io/#sud"><img src="docs/readme/note-10-seller-university.webp" alt="Note 10: Seller University Redesign"></a></td>
+    <td width="50%"><a href="https://shyamkandu.github.io/#gift"><img src="docs/readme/products/09-gift-card-suite.webp" alt="Note 9: Gift Card Suite"></a></td>
+    <td width="50%"><a href="https://shyamkandu.github.io/#sud"><img src="docs/readme/products/10-seller-university.webp" alt="Note 10: Seller University Redesign"></a></td>
   </tr>
 </table>
 
@@ -94,16 +94,16 @@ Figures are from my résumé. Public sources for the NPCI work are linked on the
 <details>
 <summary><b>The index slip and the back of a note</b></summary>
 <br>
-<img src="docs/readme/index.webp" alt="Deposit slip listing ten products with counterparty, date and the before and after of each" width="100%">
+<img src="docs/readme/sections/index.webp" alt="Deposit slip listing ten products with counterparty, date and the before and after of each" width="100%">
 <br><br>
-<img src="docs/readme/case-study.webp" alt="Back of the CBDC × Tokenized Assets note: problem, process, key decisions and the UX law behind each" width="100%">
+<img src="docs/readme/sections/case-study.webp" alt="Back of the CBDC × Tokenized Assets note: problem, process, key decisions and the UX law behind each" width="100%">
 </details>
 
 ## The other sections
 
 ### Worked at, and daily tools
 
-<img src="docs/readme/worked-at.webp" alt="Cards for NPCI, CX100 Solutions for Amazon, CodeChef and Endurance, above a row of daily tools" width="100%">
+<img src="docs/readme/sections/worked-at.webp" alt="Cards for NPCI, CX100 Solutions for Amazon, CodeChef and Endurance, above a row of daily tools" width="100%">
 
 Figma, Claude Design, Lovable, Google Stitch, Adobe XD, Illustrator, JIRA, Confluence, HTML/CSS.
 
@@ -111,13 +111,13 @@ Figma, Claude Design, Lovable, Google Stitch, Adobe XD, Illustrator, JIRA, Confl
 
 My career as a bank passbook. Each entry prints as you reach it, opens to the story behind it, and the page is stamped "Verified" at the end. [See it live](https://shyamkandu.github.io/#story)
 
-<img src="docs/readme/statement-of-account.webp" alt="Passbook with nine career entries printed in dot matrix type and a Mumbai branch stamp" width="100%">
+<img src="docs/readme/sections/statement-of-account.webp" alt="Passbook with nine career entries printed in dot matrix type and a Mumbai branch stamp" width="100%">
 
 ### UX laws, tested live · प्रयोगशाला
 
 Eleven principles behind my decisions, each tied to the product where I used it. [See it live](https://shyamkandu.github.io/#laws)
 
-<img src="docs/readme/ux-lab.webp" alt="UX lab with the goal-gradient effect selected and its progress demo running" width="100%">
+<img src="docs/readme/sections/ux-lab.webp" alt="UX lab with the goal-gradient effect selected and its progress demo running" width="100%">
 
 | Law | Where I used it | In the lab |
 | --- | --- | --- |
@@ -137,13 +137,13 @@ Eleven principles behind my decisions, each tied to the product where I used it.
 
 Four LinkedIn recommendations written as cheques from the Bank of Kind Words. [See it live](https://shyamkandu.github.io/#words)
 
-<img src="docs/readme/kind-words.webp" alt="Stack of cheques, the top one a recommendation from Sandwip Chakraborty" width="100%">
+<img src="docs/readme/sections/kind-words.webp" alt="Stack of cheques, the top one a recommendation from Sandwip Chakraborty" width="100%">
 
 ### Thought for the day · आज का विचार
 
 The blackboard from every Indian school corridor, with ten thoughts in rotation. [See it live](https://shyamkandu.github.io/#thought)
 
-<img src="docs/readme/thought-for-the-day.webp" alt="Blackboard with a Hindi proverb in chalk: drop by drop, the pot fills" width="100%">
+<img src="docs/readme/sections/thought-for-the-day.webp" alt="Blackboard with a Hindi proverb in chalk: drop by drop, the pot fills" width="100%">
 
 ### Creative practice · अभ्यास
 
@@ -151,60 +151,61 @@ Work I make every week, even when nobody asked. [See it live](https://shyamkandu
 
 **Minimal art.** 16 pieces collected as postage stamps, each reduced to one idea.
 
-<img src="docs/readme/practice-minimal-art.webp" alt="Stamp album with sixteen minimal artworks for festivals, tributes and days that matter" width="100%">
+<img src="docs/readme/practice/minimal-art.webp" alt="Stamp album with sixteen minimal artworks for festivals, tributes and days that matter" width="100%">
 
 **Photography.** 16 street and still-life frames from Mumbai, shot on a phone, each carrying a single word. Led by "Together", the frame National Geographic featured.
 
-<img src="docs/readme/practice-photography.webp" alt="The featured photograph Together above a darkroom wall of fifteen taped prints" width="100%">
+<img src="docs/readme/practice/photography.webp" alt="The featured photograph Together above a darkroom wall of fifteen taped prints" width="100%">
 
 | Braj Holi, 8 frames | Gudi Padwa, 15 frames | Paintings, 2 so far |
 | --- | --- | --- |
-| <img src="docs/readme/practice-braj-holi.webp" alt="Braj Holi photo strip"> | <img src="docs/readme/practice-gudi-padwa.webp" alt="Gudi Padwa photo strip"> | <img src="docs/readme/practice-paintings.webp" alt="Two framed paintings and an empty frame marked on the easel"> |
+| <img src="docs/readme/practice/braj-holi.webp" alt="Braj Holi photo strip"> | <img src="docs/readme/practice/gudi-padwa.webp" alt="Gudi Padwa photo strip"> | <img src="docs/readme/practice/paintings.webp" alt="Two framed paintings and an empty frame marked on the easel"> |
 
 ### Off the clock · घुमक्कड़
 
 Fintech on weekdays, ghumakkad on weekends. A pile of 15 photos to throw aside or shuffle. [See it live](https://shyamkandu.github.io/#me)
 
-<img src="docs/readme/off-the-clock.webp" alt="Pile of travel photos with Shyam in the mountains on top" width="100%">
+<img src="docs/readme/sections/off-the-clock.webp" alt="Pile of travel photos with Shyam in the mountains on top" width="100%">
 
 ### Loose change · छुट्टे पैसे
 
 Tools, skills and languages minted as 15 rupee coins, and the five payment rails as e₹ tokens. [See it live](https://shyamkandu.github.io/#skills)
 
-<img src="docs/readme/loose-change.webp" alt="Tray of rupee coins and e₹ tokens beside education and certifications" width="100%">
+<img src="docs/readme/sections/loose-change.webp" alt="Tray of rupee coins and e₹ tokens beside education and certifications" width="100%">
 
 ### Let's talk over chai · चाय पे चर्चा
 
 The contact form is a tapri. The chai is the reason, the snack is the channel, and holding the button pours the glass. [See it live](https://shyamkandu.github.io/#contact)
 
-<img src="docs/readme/contact.webp" alt="Chai stall with three chais, three snacks, a glass, a payment soundbox and a contact QR code" width="100%">
+<img src="docs/readme/sections/contact.webp" alt="Chai stall with three chais, three snacks, a glass, a payment soundbox and a contact QR code" width="100%">
 
 ## Micro-interactions
 
 **Hold to light, then turn over.** The room goes dark, a diya lights up, the watermark and full-colour portrait appear, and the security thread turns solid.
 
-<img src="docs/readme/motion-note.webp" alt="Animation: the hero note is held to the light of a diya, then flipped to its back" width="100%">
+<img src="docs/readme/motion/note.webp" alt="Animation: the hero note is held to the light of a diya, then flipped to its back" width="100%">
 
 **Try a law.** Headings settle letter by letter like a station departure board.
 
-<img src="docs/readme/motion-ux-lab.webp" alt="Animation: Hick's law and Doherty threshold demos being played" width="100%">
+<img src="docs/readme/motion/ux-lab.webp" alt="Animation: Hick's law and Doherty threshold demos being played" width="100%">
 
 **Throw a cheque.** Drag the top one past the edge and the next slides up.
 
-<img src="docs/readme/motion-cheques.webp" alt="Animation: cheques dragged aside one after another" width="100%">
+<img src="docs/readme/motion/cheques.webp" alt="Animation: cheques dragged aside one after another" width="100%">
 
 **Wipe the board.** A duster sweeps the old thought into dust and chalk writes the next one.
 
-<img src="docs/readme/motion-chalkboard.webp" alt="Animation: duster clears the blackboard and a new line is written in chalk" width="100%">
+<img src="docs/readme/motion/chalkboard.webp" alt="Animation: duster clears the blackboard and a new line is written in chalk" width="100%">
 
 | Throw a coin | Pour a chai |
 | --- | --- |
-| <img src="docs/readme/motion-coins.webp" alt="Animation: coins drop into the tray, collide and get thrown" width="480"> | <img src="docs/readme/motion-chai.webp" alt="Animation: chai pours, gulal bursts, the soundbox confirms and an order slip prints" width="340"> |
+| <img src="docs/readme/motion/coins.webp" alt="Animation: coins drop into the tray, collide and get thrown" width="480"> | <img src="docs/readme/motion/chai.webp" alt="Animation: chai pours, gulal bursts, the soundbox confirms and an order slip prints" width="340"> |
 | Coins fall, collide, stack and roll with real weight. | A full glass sets off gulal, a soundbox announcement and a printed order slip. |
 
 | Where | Detail |
 | --- | --- |
 | Notes | Line patterns draw themselves, serial numbers roll into place, the note tilts with the cursor and the holographic seal shifts colour |
+| Screens | Product screens open in a viewer with zoom up to 300% |
 | Wallet rail | Small notes on the right edge show where you are and jump to any product |
 | Theme switch | The new theme opens as a circle from the button you pressed |
 | Passbook | Rows print behind a moving print head, then the stamp lands |
@@ -236,15 +237,17 @@ There are no audio files. Every sound is synthesised in the browser with the Web
 
 | Key | Action |
 | --- | --- |
-| `F` | Turn the current note over |
-| Hold `L` | Hold the current note to the light |
+| `F` | Turn the current note over, while the notes are on screen |
+| Hold `L` | Hold the current note to the light, while the notes are on screen |
 | `Esc` | Turn the note back, or close the menu or an open picture |
 | `↑` `↓` | Move between UX laws |
 | `←` `→` | Move between gallery tabs, or between pictures in the viewer |
 | Hold `Space` or `Enter` | Light a note or pour the chai when its button is focused |
+| `Enter` | Open the top photo in Off the clock |
 
 - Visitors who prefer reduced motion get a still version: no tilts, no physics, no typing effects.
 - Dark and light themes follow the system setting until you choose one, and the choice is remembered.
+- Skip links at the top jump to the product list or past the ten notes.
 - Controls are labelled for screen readers, and the blackboard thought is also available as text.
 - The layout adapts to phones, where notes become portrait and pictures can be swiped.
 
@@ -254,7 +257,7 @@ One `index.html` with its own CSS and JavaScript. No framework, no build step, n
 
 | Part | Approach |
 | --- | --- |
-| Banknote patterns | SVG guilloche curves generated from hypotrochoid equations |
+| Banknote patterns | SVG guilloche curves generated from hypotrochoid equations, then drawn once to an image so scrolling stays smooth |
 | Note stack | Sticky positioning, with scroll-linked scale, rotation and dimming |
 | Coins | Custom 2D physics: gravity, collisions, friction and throw velocity |
 | Blackboard and gulal | Canvas 2D |
@@ -267,10 +270,24 @@ One `index.html` with its own CSS and JavaScript. No framework, no build step, n
 
 ```text
 .
-├── index.html               the whole site
+├── index.html                 the whole site
+├── README.md
 ├── Shyam_Kandu_Resume.pdf
-├── assets/img/              product screens, artwork and photographs
-└── docs/readme/             screenshots and clips used on this page
+├── assets/img/
+│   ├── brand/                 favicon, touch icon, share image
+│   ├── profile/               portrait, watermark, hills
+│   ├── products/              screens for the ten products
+│   ├── minimal-art/           16 artworks
+│   ├── photography/           16 photographs
+│   ├── braj-holi/             8 photographs
+│   ├── gudi-padwa/            15 photographs
+│   ├── paintings/             2 paintings
+│   └── off-the-clock/         15 personal photos
+└── docs/readme/
+    ├── sections/              section screenshots
+    ├── products/              the ten notes
+    ├── practice/              creative practice screenshots
+    └── motion/                interaction clips
 ```
 
 To run it locally:
