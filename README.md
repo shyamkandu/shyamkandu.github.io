@@ -101,7 +101,7 @@ Figures are from my résumé. Public sources for the NPCI work are linked on the
 
 ### The full case, on the back of each note
 
-"Read the case" turns the note over. The summary comes first, and the full case continues below it: context, who it served, annotated screens, decisions with what each one replaced, results, and what I would change. A menu on the note jumps to any part. The voucher balance proposal is part of the Gift Card Suite. Two figures can be tried: the minimum top-up in Add Money, and the button pair checker in Tuxedo.
+"Read the case" turns the note over. The summary comes first, and the full case continues below it: context, who it served, annotated screens, decisions with what each one replaced, results, and what I would change. A menu on the note jumps to any part. The address changes with the note, so a case can be shared by copying the link, and a turned note prints as a document. The voucher balance proposal is part of the Gift Card Suite. Two figures can be tried: the minimum top-up in Add Money, and the button pair checker in Tuxedo.
 
 ## The other sections
 
@@ -268,17 +268,20 @@ One `index.html` with its own CSS and JavaScript. No framework, no build step, n
 | Sound | Web Audio API, plus the Web Speech API for the soundbox |
 | Theme change | View Transitions API, with an instant switch as the fallback |
 | Reveals | IntersectionObserver |
-| Type | Rozha One, Hind, Kalam, DotGothic16 and Mrs Saint Delafield from Google Fonts |
+| Type | Rozha One, Hind, Kalam, DotGothic16 and Mrs Saint Delafield, as trimmed copies in `assets/fonts`. New Hindi or Marathi words may need a letter shape that the trimmed copy left out |
 | Visitor count | A hosted counter API. The site works without it |
 | Hosting | GitHub Pages |
 
 ```text
 .
 ├── index.html                 the portfolio
+├── 404.html                   page not found
+├── robots.txt, sitemap.xml    for search engines
 ├── case-studies/              the text of each full case, shown on its note
 ├── README.md
 ├── Shyam_Kandu_Resume.pdf
 ├── assets/css/                styles for the full cases
+├── assets/fonts/              trimmed fonts and their licence
 ├── assets/img/
 │   ├── brand/                 favicon, touch icon, share image
 │   ├── profile/               portrait, watermark, hills
