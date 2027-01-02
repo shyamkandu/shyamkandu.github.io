@@ -938,6 +938,12 @@ section:focus,.slot:focus{outline:none}
 .n-act{right:4cqw;flex-wrap:nowrap}
 .nb{padding:0 12px;font-size:12px}
 .foil{bottom:calc(4.4cqw + 52px)}}
+.sc-body figure+figure{border-top:1px solid #D5DCD8}
+.sc-body figure{width:max-content;min-width:100%}
+.sc-body figcaption{position:sticky;left:0;width:min(980px,94vw);padding:14px 18px 10px;color:#14211E;line-height:1.4}
+.sc-body figcaption:empty{display:none}
+.sc-body figcaption b{font-weight:600;color:#4C5C57;margin-right:6px}
+.n-win picture{display:contents}
 /* the turned side shares a plane with its parents, so without this a mouse click can land on them and miss the button */
 .tilt,.note{pointer-events:none}.face{pointer-events:auto}
 /* the back of a note holds the whole case: it is taller than the front, and the bar on top stays while you read */
@@ -1086,6 +1092,15 @@ const root=document.documentElement;
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,FINE=matchMedia('(hover:hover) and (pointer:fine)').matches;
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));const still=()=>RM;const slug=s=>s.toLowerCase().replace(/[^a-z]+/g,'-');
 const IMG={cd:"assets/img/products/01-cbdc-tokenized-assets.webp",sb:"assets/img/products/02-cbdc-umi-sandbox.webp",pcbdc:"assets/img/products/03-programmable-cbdc-wallet.webp",den:"assets/img/products/03-programmable-cbdc-wallet-denominations.webp",iupi:"assets/img/products/04-iupi-certification.webp",nf:"assets/img/products/05-nfinite-certification.webp",onb:"assets/img/products/06-npci-onboard.webp",add:"assets/img/products/07-add-money-turbo-checkout.webp",tux:"assets/img/products/08-tuxedo-design-system.webp",gift:"assets/img/products/09-gift-card-suite.webp",sud:"assets/img/products/10-seller-university.webp",sum:"assets/img/products/10-seller-university-more.webp"};
+/* what shows in the window of each note: a tall cut for wide screens and a wide cut for phones */
+const CARD={cd:['01-cbdc-tokenized-assets',[326, 398],[760, 470],'Welcome page of the tokenized Certificate of Deposit platform'],sb:['02-cbdc-umi-sandbox',[512, 626],[1008, 624],'Sign-in page of the live sandbox, with the CBDC Sandbox and the Tokenization Sandbox'],nf:['05-nfinite-certification',[565, 691],[1008, 624],'Nfinite: signing in with an authenticator, and the home page'],add:['07-add-money-turbo-checkout',[720, 880],[1008, 624],'Add Money sheet: the balance is ₹300, and ₹419 is the smallest amount that completes the recharge'],tux:['08-tuxedo-design-system',[720, 880],[1008, 624],'Button emphasis: four levels, and a pair that works next to a pair that does not'],gift:['09-gift-card-suite',[720, 880],[760, 470],'Amazon Pay gift cards: a card to print and fold, and an animated birthday card'],sud:['10-seller-university',[520, 636],[520, 322],'Seller University on mobile, with the first lesson ready to play']};
+/* every screen behind a note, in the order of its story. 0 and 1 are the product images below */
+const SHOTS={sb:[['sandbox-sign-in-live',1389,760,'Sign-in. Two sandboxes, one door'],[0,0,0,'The home page for retail CBDC'],['sandbox-server-status',760,475,'A bank’s own servers, and where each approval stands'],['sandbox-credentials',760,612,'Temporary credentials for a dummy bank, as maker or checker']],
+nf:[['nfinite-home-live',1389,868,'The public home page'],[0,0,0,'The full home page, as designed'],['nfinite-onboarding-organisation',1166,656,'Self-onboarding, step 2: the organisation'],['nfinite-onboarding-admin',1166,656,'Self-onboarding, step 3: the admin'],['nfinite-sign-in',1166,768,'Sign-in, with the authenticator already selected'],['nfinite-authenticator-setup',666,438,'Setting up the authenticator'],['nfinite-backup-codes',666,438,'Backup codes'],['nfinite-terminology',683,384,'The terminology library'],['nfinite-faqs',683,492,'Questions, filtered by product'],['nfinite-faq-review',683,440,'An admin approves or denies an answer'],['nfinite-chat',712,245,'The planned assistant']],
+add:[['add-money-north-star',1900,876,'The North Star: pay, choose Balance, add the missing amount'],['add-money-north-star-done',1900,876,'The North Star: PIN, progress and confirmation'],['add-money-first-release',1900,874,'First release: the top-up moves to a second sheet'],['add-money-april',1400,2239,'April: Add Money leads to the old journey and back'],['add-money-third-quarter',1400,2262,'Third quarter: one confirmation for both'],['add-money-two-actions',1100,369,'The header that joins two actions'],[0,0,0,'The design document: a persona, a day of payments and the key findings']],
+gift:[['gift-animated',700,1426,'The animated gift card page'],['gift-animated-preview',1700,900,'Choosing the card, the preview, and the email it arrives in'],['gift-print-goal',1700,955,'Print at Home, a new delivery option'],['gift-print-preview',560,1114,'The preview: download, print, fold'],['gift-print-order',521,460,'The order page, with a Download button'],['gift-print-photo',1700,955,'Second phase: your own photo on the card'],['voucher-claim',700,1267,'Vouchers: adding one, as it was'],['voucher-entry',900,223,'Vouchers: beside the balance, as proposed'],['voucher-proposal',1500,957,'Vouchers: claiming one, proposed wireframes'],[0,0,0,'The Print at Home design document']],
+pcbdc:[[0,0,0,'A programmable token, with its rules on its face'],[1,0,0,'The e₹ denomination set']],
+sud:[[0,0,0,'Seller University on desktop'],[1,0,0,'Seller University on mobile']]};
 const IMGD={"cd":[760,405],"sb":[600,1346],"pcbdc":[475,760],"den":[760,171],"iupi":[420,760],"nf":[349,760],"onb":[400,760],"add":[440,2400],"tux":[760,459],"gift":[600,2400],"sud":[397,760],"sum":[520,2400],"open":[480,476],"heroMe":[570,760],"hills":[508,560]};
 const SRC={ab:['SEBI and RBI launch Demat 2.0 pilot for tokenised corporate bonds','Angel One, 11 Sep 2026','https://www.angelone.in/news/market-updates/sebi-rbi-launch-demat-2-0-pilot-for-tokenised-corporate-bonds-cbdc-settlement'],
 nse:['NSE on India’s first tokenised bond issuances','NSE press release, 17 Sep 2026','https://nsearchives.nseindia.com//web/pressrelease/2026-09/PR_cc_17092026_20260917140129.pdf'],
@@ -1203,7 +1218,7 @@ const W=[
 IMG.open="assets/img/profile/watermark.webp";IMG.heroMe="assets/img/profile/portrait.webp";IMG.hills="assets/img/profile/hills.webp";
 const PAL={cd:['#E4E0F1','#3A2D7C'],sb:['#E0E6F3','#243C86'],pcbdc:['#EEE2EC','#69295C'],iupi:['#F1E7CB','#74470E'],nf:['#EEEAD2','#62520F'],onb:['#F2E1CF','#7A3912'],add:['#DCEAF1','#12506E'],tux:['#D9EDEA','#0F5C56'],gift:['#E1E8F4','#1E3E7A'],sud:['#E6ECEE','#2D4957']};
 const DEN={cd:['T+0','real-time settlement'],sb:['150+','fintechs testing'],pcbdc:['35%','faster settlement'],iupi:['10','days, from 6 weeks'],nf:['21','days, from 3 months'],onb:['AI','document checks'],add:['40%','fewer drop-offs'],tux:['50+','screens, one system'],gift:['3×','year-on-year sales'],sud:['+52%','engagement']};
-const POS={hero:'50% 18%',pcbdc:'50% 30%',cd:'50% 50%',tux:'50% 40%',den:'50% 50%'};
+const POS={hero:'50% 18%',pcbdc:'50% 30%'};
 const MICRO='SHYAM KANDU DESIGNS HOW MONEY MOVES UPI IUPI BBPS CBDC IMPS '.repeat(8);
 const THREAD='UPI IUPI BBPS CBDC IMPS '.repeat(12);
 const HERO={k:'hero',hero:1,paper:'#DDEBE3',ink:'#124A43',serial:'SK7862026',denom:'e₹',dsub:'Series 2026',issuer:'Senior UI/UX Designer, NPCI, Mumbai. नमस्ते',title:'Shyam Kandu',lede:'I promise to design how money moves: UPI, the digital rupee and the rails between banks, from settlement to certification, prototyped in code.',img:'heroMe',alt:'Shyam Kandu in a navy kurta and white stole, looking up at the sky over a mustard field',foil:'₹'};
@@ -1211,11 +1226,14 @@ const NOTES=[HERO,...P.map((p,i)=>({...p,paper:PAL[p.k][0],ink:PAL[p.k][1],seria
 const esc=s=>String(s);
 const asc=s=>[...s].map((c,i)=>`<span style="font-size:calc(var(--sm,1)*${(1.15+i*.13).toFixed(2)}cqw)">${c}</span>`).join('');
 
+function winImg(n){const c=CARD[n.k],at=(w,h,src,alt)=>`<img ${n.hero?'fetchpriority="high"':'loading="lazy"'} decoding="sync" width="${w}" height="${h}" src="${src}" alt="${alt}"`;
+ if(c){const d='assets/img/products/cards/'+c[0];return `<picture><source media="(max-width:760px)" srcset="${d}-wide.webp" width="${c[2][0]}" height="${c[2][1]}">${at(...c[1],d+'.webp',c[3])}></picture>`}
+ return at(...IMGD[n.img],IMG[n.img],n.alt)+` style="${POS[n.k]?'object-position:'+POS[n.k]:''}">`}
 function frontHTML(n){return `<div class="face front"><svg class="guil pending" aria-hidden="true"></svg><div class="frame"></div>
 <p class="micro t" aria-hidden="true">${MICRO}</p><p class="micro b" aria-hidden="true">${MICRO}</p>
 <p class="n-serial" aria-label="Serial ${n.serial}">${asc(n.serial)}</p><p class="n-vserial" aria-hidden="true">${n.serial}</p>
 <p class="n-denom"><span class="dv">${n.denom}</span><small>${n.dsub}${n.hero?'<br><span lang="hi">शृंखला 2026</span>':''}</small></p>
-<div class="n-win${n.hero?' oval':''}"><img ${n.hero?'fetchpriority="high"':'loading="lazy"'} decoding="sync" width="${IMGD[n.img][0]}" height="${IMGD[n.img][1]}" src="${IMG[n.img]}" alt="${n.alt}" style="${POS[n.k]?'object-position:'+POS[n.k]:''}"><span class="stamp" aria-hidden="true">Specimen<span lang="hi">नमूना</span></span></div>
+<div class="n-win${n.hero?' oval':''}">${winImg(n)}<span class="stamp" aria-hidden="true">Specimen<span lang="hi">नमूना</span></span></div>
 <span class="thread" aria-hidden="true"><i>${THREAD}</i></span>
 <div class="wm" aria-hidden="true">${n.hero?`<img loading="lazy" decoding="async" src="${IMG.open}" alt="">`:'<b>SK</b>'}</div>
 <span class="foil" aria-hidden="true"><b>${n.foil}</b></span>
@@ -1337,7 +1355,8 @@ addEventListener('keyup',e=>{if(e.key==='l'||e.key==='L')light(false)});
 
 /* screens dialog */
 const dlg=$('#screens'),scBody=$('#scBody');
-function openScreens(k){const p=P.find(x=>x.k===k);if(!p)return;$('#scTitle').textContent=p.t;scBody.innerHTML=`<img decoding="async" width="${IMGD[p.k][0]}" height="${IMGD[p.k][1]}" src="${IMG[p.k]}" alt="Screens from ${p.t}">${p.x?`<img decoding="async" width="${IMGD[p.x][0]}" height="${IMGD[p.x][1]}" src="${IMG[p.x]}" alt="More screens from ${p.t}">`:''}`;dlg.showModal?dlg.showModal():dlg.setAttribute('open','');setZoom(1);scBody.scrollTop=scBody.scrollLeft=0}
+function openScreens(k){const p=P.find(x=>x.k===k);if(!p)return;const own=[p.k,p.x].filter(Boolean),L=(SHOTS[k]||own.map((_,i)=>[i,0,0,i?'More screens':'The screen'])).map(([f,w,h,c])=>typeof f==='number'?[IMG[own[f]],...IMGD[own[f]],c]:[`assets/img/case-studies/screens/${f}.webp`,w,h,c]);
+ $('#scTitle').textContent=p.t;scBody.innerHTML=L.map(([src,w,h,c],i)=>`<figure><figcaption>${L.length>1?`<b>${i+1} of ${L.length}</b> `:''}${SHOTS[k]?c:''}</figcaption><img ${i>1?'loading="lazy" ':''}decoding="async" width="${w}" height="${h}" src="${src}" alt="${SHOTS[k]?c:'Screens from '+p.t}"></figure>`).join('');dlg.showModal?dlg.showModal():dlg.setAttribute('open','');setZoom(1);scBody.scrollTop=scBody.scrollLeft=0}
 /* 100% fits the window, up to 1.5x the image's own size */
 const ZS=[1,1.5,2,3];let zi=0;
 function setZoom(z,px,py){const i=ZS.indexOf(z);zi=i<0?0:i;const ow=scBody.scrollWidth,oh=scBody.scrollHeight,ax=px??scBody.clientWidth/2,ay=py??scBody.clientHeight/2,fx=(scBody.scrollLeft+ax)/ow,fy=(scBody.scrollTop+ay)/oh;$$('img',scBody).forEach(im=>{const w=+im.getAttribute('width');im.style.width=Math.round(Math.min(scBody.clientWidth,w*1.5)*ZS[zi])+'px'});scBody.classList.toggle('zoomed',zi>0);if(zi||px!=null||oh!==scBody.scrollHeight){scBody.scrollLeft=fx*scBody.scrollWidth-ax;scBody.scrollTop=fy*scBody.scrollHeight-ay}$('#scPct').textContent=ZS[zi]*100+'%';$('#scOut').disabled=!zi;$('#scIn').disabled=zi===ZS.length-1}
@@ -1352,7 +1371,7 @@ const caseAt=()=>{const m=/^#case\/([\w-]+)$/.exec(location.hash);return m&&Obje
 let caseCss;const inNote=(box,el)=>{const b=box.closest('.back-in'),bar=$(innerWidth>760?'.b-head':'.b-go',b);return el?el.getBoundingClientRect().top-b.getBoundingClientRect().top+b.scrollTop-bar.offsetHeight-18:0};
 function toPart(box,el){box.closest('.back-in').scrollTo({top:inNote(box,el),behavior:still()?'auto':'smooth'})}
 function loadCase(note){const box=$('.b-more',note);if(!box||box.dataset.s)return;box.dataset.s='1';const k=box.dataset.k,say=$('p',box);say.textContent='Loading the full case';
- caseCss??=new Promise((ok,no)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='assets/css/case-study.css?v=3';l.onload=ok;l.onerror=()=>{l.remove();caseCss=null;no()};document.head.append(l)});
+ caseCss??=new Promise((ok,no)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='assets/css/case-study.css?v=4';l.onload=ok;l.onerror=()=>{l.remove();caseCss=null;no()};document.head.append(l)});
  Promise.all([fetch(`case-studies/${CASE[k]}/`).then(x=>x.ok?x.text():Promise.reject()),caseCss]).then(([h])=>{const a=new DOMParser().parseFromString(h.replaceAll('../../',''),'text/html').querySelector('.cs');if(!a)throw 0;
   const el=document.importNode(a,true);box.replaceWith(el);note.querySelector('.back').classList.add('done');const to=$('.b-to',note),parts=$$('[data-t]',el);
   to.insertAdjacentHTML('beforeend',parts.map(s=>`<option value="${s.id}">${s.dataset.t}</option>`).join(''));to.addEventListener('change',()=>toPart(el,document.getElementById(to.value)));

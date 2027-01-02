@@ -283,6 +283,7 @@ One `index.html` with its own CSS and JavaScript. No framework, no build step, n
 │   ├── brand/                 favicon, touch icon, share image
 │   ├── profile/               portrait, watermark, hills
 │   ├── products/              screens for the ten products
+│   │   └── cards/             the picture on each note, tall and wide
 │   ├── case-studies/
 │   │   ├── screens/           product screens used in the case studies
 │   │   ├── patterns/          banknote line patterns

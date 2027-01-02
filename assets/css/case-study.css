@@ -261,6 +261,7 @@ font-size:1.0625rem;line-height:1.62;color:var(--on);color-scheme:light;margin-t
 .cs .c-sub>h3{font-family:var(--fd);font-weight:400;font-size:clamp(1.45rem,2.5cqw,1.95rem);line-height:1.15;margin-bottom:.6em;text-wrap:balance}
 .cs .c-sec:focus{outline:none}
 .cs .c-sec:focus{outline:none}
+@container (min-width:701px){.cs .c-trio.c-n2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cs h2{font-size:clamp(1.55rem,2.7cqw,2.1rem);max-width:28ch}
 .cs .c-sub>h3{font-size:clamp(1.25rem,2cqw,1.55rem)}
 .cs .c-live{margin:0 0 clamp(24px,3cqw,36px)}
