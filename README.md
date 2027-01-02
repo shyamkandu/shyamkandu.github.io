@@ -205,6 +205,7 @@ The contact form is a tapri. The chai is the reason, the snack is the channel, a
 | Where | Detail |
 | --- | --- |
 | Notes | Line patterns draw themselves, serial numbers roll into place, the note tilts with the cursor and the holographic seal shifts colour |
+| Screens | Product screens open in a viewer with zoom up to 300% |
 | Wallet rail | Small notes on the right edge show where you are and jump to any product |
 | Theme switch | The new theme opens as a circle from the button you pressed |
 | Passbook | Rows print behind a moving print head, then the stamp lands |
@@ -236,15 +237,17 @@ There are no audio files. Every sound is synthesised in the browser with the Web
 
 | Key | Action |
 | --- | --- |
-| `F` | Turn the current note over |
-| Hold `L` | Hold the current note to the light |
+| `F` | Turn the current note over, while the notes are on screen |
+| Hold `L` | Hold the current note to the light, while the notes are on screen |
 | `Esc` | Turn the note back, or close the menu or an open picture |
 | `↑` `↓` | Move between UX laws |
 | `←` `→` | Move between gallery tabs, or between pictures in the viewer |
 | Hold `Space` or `Enter` | Light a note or pour the chai when its button is focused |
+| `Enter` | Open the top photo in Off the clock |
 
 - Visitors who prefer reduced motion get a still version: no tilts, no physics, no typing effects.
 - Dark and light themes follow the system setting until you choose one, and the choice is remembered.
+- Skip links at the top jump to the product list or past the ten notes.
 - Controls are labelled for screen readers, and the blackboard thought is also available as text.
 - The layout adapts to phones, where notes become portrait and pictures can be swiped.
 
@@ -254,7 +257,7 @@ One `index.html` with its own CSS and JavaScript. No framework, no build step, n
 
 | Part | Approach |
 | --- | --- |
-| Banknote patterns | SVG guilloche curves generated from hypotrochoid equations |
+| Banknote patterns | SVG guilloche curves generated from hypotrochoid equations, then drawn once to an image so scrolling stays smooth |
 | Note stack | Sticky positioning, with scroll-linked scale, rotation and dimming |
 | Coins | Custom 2D physics: gravity, collisions, friction and throw velocity |
 | Blackboard and gulal | Canvas 2D |
